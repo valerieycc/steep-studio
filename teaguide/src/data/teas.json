@@ -1,0 +1,92 @@
+[
+  {
+    "id": "longjing",
+    "name": "Longjing (Dragon Well)",
+    "origin": { "country": "China", "region": "Hangzhou, Zhejiang" },
+    "brewing": {
+      "temperature": "75–80 °C (167–176 °F)",
+      "time": "2–3 minutes",
+      "ratio": "1 g tea per 50–60 ml water",
+      "steps": [
+        "Use a glass or gaiwan to appreciate the leaves.",
+        "Rinse with cool water only if desired; many skip this step.",
+        "Steep 2–3 min, then pour off. Can reinfuse 2–3 times."
+      ]
+    },
+    "caffeine": "Medium",
+    "theanine": "Moderate – supports calm focus",
+    "demo": "Longjing is a pan-fired green tea with a flat, sword-shaped leaf. It has a delicate, nutty, and slightly sweet flavor with little astringency. Best brewed at lower temperatures to avoid bitterness."
+  },
+  {
+    "id": "earl-grey",
+    "name": "Earl Grey",
+    "origin": { "country": "Blend", "region": "Typically Ceylon + bergamot" },
+    "brewing": {
+      "temperature": "95–100 °C (203–212 °F)",
+      "time": "3–5 minutes",
+      "ratio": "1 tsp per 200 ml water",
+      "steps": [
+        "Use freshly boiled water.",
+        "Steep 3–5 minutes depending on strength preference.",
+        "Add milk or lemon to taste; both are traditional."
+      ]
+    },
+    "caffeine": "Medium–high",
+    "theanine": "Moderate",
+    "demo": "Earl Grey is black tea scented with bergamot oil. It’s bold and citrusy, good with or without milk. Brew hot for a full-bodied cup."
+  },
+  {
+    "id": "matcha",
+    "name": "Matcha",
+    "origin": { "country": "Japan", "region": "Uji, Nishio, and others" },
+    "brewing": {
+      "temperature": "70–80 °C (158–176 °F)",
+      "time": "Whisk and drink immediately",
+      "ratio": "1–2 g (½–1 tsp) per 60–80 ml water",
+      "steps": [
+        "Sift matcha into a bowl to avoid lumps.",
+        "Add a small amount of hot water and whisk in a W or M motion until frothy.",
+        "Add remaining water or drink as thick usucha. No steeping time – consume right away."
+      ]
+    },
+    "caffeine": "High (per serving, often 1–2 g powder)",
+    "theanine": "High – promotes sustained alertness without jitters",
+    "demo": "Matcha is shade-grown green tea ground into a fine powder. You consume the whole leaf, so flavor and caffeine are concentrated. Whisk with a chasen for a smooth, frothy cup."
+  },
+  {
+    "id": "tieguanyin",
+    "name": "Tieguanyin (Iron Goddess)",
+    "origin": { "country": "China", "region": "Anxi, Fujian" },
+    "brewing": {
+      "temperature": "90–95 °C (194–203 °F)",
+      "time": "20–40 seconds per infusion (gongfu style)",
+      "ratio": "5–7 g per 100 ml in a gaiwan or small pot",
+      "steps": [
+        "Rinse leaves with hot water for a few seconds, then discard.",
+        "First infusion 20–30 s, then increase by 5–10 s for each subsequent steep.",
+        "Good for 6–8 or more infusions."
+      ]
+    },
+    "caffeine": "Medium",
+    "theanine": "Moderate–high",
+    "demo": "Tieguanyin is an oolong with a floral, orchid-like aroma and a smooth, slightly sweet finish. Gongfu brewing in a gaiwan brings out layers of flavor across many short steeps."
+  },
+  {
+    "id": "darjeeling",
+    "name": "Darjeeling",
+    "origin": { "country": "India", "region": "Darjeeling, West Bengal" },
+    "brewing": {
+      "temperature": "90–95 °C (194–203 °F)",
+      "time": "3–4 minutes",
+      "ratio": "1 tsp per 200 ml water",
+      "steps": [
+        "Use water just off the boil.",
+        "Steep 3–4 min for first flush; slightly longer for second flush if desired.",
+        "Best drunk without milk to appreciate the muscatel and floral notes."
+      ]
+    },
+    "caffeine": "Medium",
+    "theanine": "Moderate",
+    "demo": "Darjeeling is often called the “champagne of teas.” First flush is lighter and floral; second flush has more muscatel and body. A classic black tea that benefits from careful water temperature."
+  }
+]

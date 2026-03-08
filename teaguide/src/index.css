@@ -1,0 +1,46 @@
+:root {
+  font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #2c2416;
+  background-color: #f8f5f0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Misty Tea Clay palette */
+  --color-cream: #f8f5f0;
+  --color-cream-dark: #ebe6de;
+  --color-clay: #b8956b;
+  --color-clay-light: #d4c4a8;
+  --color-tea: #5c6b4f;
+  --color-tea-light: #7d8b6f;
+  --color-earth: #2c2416;
+  --color-earth-muted: #5a5348;
+  --color-border: #ddd6cb;
+  --shadow-soft: 0 2px 12px rgba(44, 36, 22, 0.06);
+  --shadow-card: 0 4px 20px rgba(44, 36, 22, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+@media (min-width: 640px) {
+  #root {
+    padding: 2rem 1.5rem;
+  }
+}

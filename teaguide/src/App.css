@@ -1,0 +1,249 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.app-header {
+  text-align: center;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--color-earth);
+  letter-spacing: -0.02em;
+}
+
+.app-subtitle {
+  margin: 0.35rem 0 0;
+  font-size: 0.95rem;
+  color: var(--color-earth-muted);
+}
+
+.app-main {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.app-placeholder {
+  margin: 0;
+  padding: 2rem;
+  text-align: center;
+  color: var(--color-earth-muted);
+  background: var(--color-cream-dark);
+  border-radius: 12px;
+  font-size: 0.95rem;
+}
+
+/* ----- TeaSelector ----- */
+.tea-selector {
+  position: relative;
+}
+
+.tea-selector label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-earth);
+  margin-bottom: 0.4rem;
+}
+
+.tea-selector .search-row {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.tea-selector input {
+  flex: 1;
+  padding: 0.65rem 0.9rem;
+  font-size: 1rem;
+  font-family: inherit;
+  color: var(--color-earth);
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  box-shadow: var(--shadow-soft);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.tea-selector input::placeholder {
+  color: var(--color-earth-muted);
+  opacity: 0.8;
+}
+
+.tea-selector input:focus {
+  outline: none;
+  border-color: var(--color-clay);
+  box-shadow: 0 0 0 3px rgba(184, 149, 107, 0.2);
+}
+
+.tea-selector .clear-btn {
+  padding: 0.65rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  font-family: inherit;
+  color: var(--color-earth-muted);
+  background: var(--color-cream-dark);
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.tea-selector .clear-btn:hover {
+  background: var(--color-clay-light);
+  color: var(--color-earth);
+}
+
+.tea-list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin: 0.25rem 0 0;
+  padding: 0.35rem 0;
+  list-style: none;
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  box-shadow: var(--shadow-card);
+  max-height: 280px;
+  overflow-y: auto;
+  z-index: 10;
+}
+
+.tea-list li {
+  padding: 0.6rem 0.9rem;
+  cursor: pointer;
+  transition: background 0.15s;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.tea-list li:hover,
+.tea-list li.selected {
+  background: var(--color-cream-dark);
+}
+
+.tea-list li .tea-list-origin {
+  font-size: 0.8rem;
+  color: var(--color-earth-muted);
+}
+
+.tea-list-empty {
+  cursor: default;
+  color: var(--color-earth-muted);
+  font-size: 0.9rem;
+}
+
+/* ----- TeaDetail ----- */
+.tea-detail {
+  background: #fff;
+  border-radius: 14px;
+  padding: 1.5rem 1.25rem;
+  box-shadow: var(--shadow-card);
+  border: 1px solid var(--color-border);
+}
+
+.tea-detail-name {
+  margin: 0 0 1.25rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-tea);
+  letter-spacing: -0.02em;
+}
+
+.tea-detail-section {
+  margin-bottom: 1.25rem;
+}
+
+.tea-detail-section:last-child {
+  margin-bottom: 0;
+}
+
+.tea-detail-section h3 {
+  margin: 0 0 0.4rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-clay);
+}
+
+.tea-detail-section h4 {
+  margin: 0.6rem 0 0.35rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-earth);
+}
+
+.tea-detail-section p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--color-earth);
+}
+
+.tea-detail-demo {
+  line-height: 1.65;
+}
+
+.brewing-dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.25rem 1.2rem;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.brewing-dl dt {
+  margin: 0;
+  font-weight: 500;
+  color: var(--color-earth-muted);
+}
+
+.brewing-dl dd {
+  margin: 0;
+  color: var(--color-earth);
+}
+
+.brewing-steps {
+  margin: 0.35rem 0 0;
+  padding-left: 1.25rem;
+}
+
+.brewing-steps li {
+  margin-bottom: 0.35rem;
+  font-size: 0.95rem;
+  color: var(--color-earth);
+  line-height: 1.5;
+}
+
+.tea-detail-meta p {
+  font-size: 0.9rem;
+  color: var(--color-earth-muted);
+}
+
+.tea-detail-meta strong {
+  color: var(--color-earth);
+}
+
+@media (min-width: 640px) {
+  .app-header h1 {
+    font-size: 2rem;
+  }
+
+  .tea-detail {
+    padding: 1.75rem 1.5rem;
+  }
+
+  .tea-detail-name {
+    font-size: 1.65rem;
+  }
+}

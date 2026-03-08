@@ -17,11 +17,17 @@
         "comments": [],
         "requiredExtensions": {
             "codexEditor": "0.22.0"
-        }
+        },
+        "validationCount": 1,
+        "validationCountAudio": 1,
+        "abbreviation": ""
     },
     "idAuthorities": {},
     "identification": {},
-    "languages": [],
+    "languages": [
+        {},
+        {}
+    ],
     "type": {
         "flavorType": {
             "name": "default",
@@ -109,5 +115,59 @@
     "ingredients": {},
     "copyright": {
         "shortStatements": []
-    }
+    },
+    "edits": [
+        {
+            "editMap": [
+                "meta",
+                "validationCount"
+            ],
+            "value": 1,
+            "timestamp": 1772916811155,
+            "type": "user-edit",
+            "author": "unknown"
+        },
+        {
+            "editMap": [
+                "meta",
+                "validationCountAudio"
+            ],
+            "value": 1,
+            "timestamp": 1772916811155,
+            "type": "user-edit",
+            "author": "unknown"
+        },
+        {
+            "editMap": [
+                "meta",
+                "abbreviation"
+            ],
+            "value": "",
+            "timestamp": 1772916811155,
+            "type": "user-edit",
+            "author": "unknown"
+        },
+        {
+            "editMap": [
+                "languages"
+            ],
+            "value": [
+                {},
+                {}
+            ],
+            "timestamp": 1772916811156,
+            "type": "user-edit",
+            "author": "unknown"
+        },
+        {
+            "editMap": [
+                "spellcheckIsEnabled"
+            ],
+            "value": false,
+            "timestamp": 1772916811156,
+            "type": "user-edit",
+            "author": "unknown"
+        }
+    ],
+    "spellcheckIsEnabled": false
 }
