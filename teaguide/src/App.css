@@ -247,3 +247,26 @@
     font-size: 1.65rem;
   }
 }
+
+.hero-image-wrap {
+  margin-top: -0.25rem;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-card);
+  background: #ece6db;
+}
+
+.hero-image {
+  width: 100%;
+  display: block;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center;
+}
+
+@media (min-width: 640px) {
+  .hero-image {
+    aspect-ratio: 21 / 9;
+  }
+}
