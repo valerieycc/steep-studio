@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "cd teaguide && npm install",
+  "buildCommand": "cd teaguide && npm run build",
+  "outputDirectory": "teaguide/dist"
+}
